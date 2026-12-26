@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="main">
+        <h2>Tip Calculator</h2>
+        <h4>Enter the bill amount and tip percentage to calculate the total.</h4>
+        <label for="bill">Bill amount:</label><br>
+        <input type="number" name="bill" id="bill_amount"><br>
+        <label for="tip">Tip percentage:</label><br>
+        <input type="number" name="tip" id="tip_percentage"><br>
+        <button onclick="calculate()">CALCULATE</button>
+        <h5>Total : <span id="total"></span></h5>
+    </div>
+
+    <script>
+        let bill = document.getElementById("bill_amount");
+        let tip = document.getElementById("tip_percentage");
+        let total = document.getElementById("total")
+        let amount = bill.value
+
+        function calculate(){
+            let billvalue = Number(bill.value);
+            let tipvalue = Number(tip.value);
+            let totalvalue = billvalue+(billvalue*(tipvalue/100))
+            total.textContent = totalvalue
+        }
+
+    </script>
+</body>
+</html>
