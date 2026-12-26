@@ -1,5 +1,7 @@
 # Tip Calculator
 
+**Live Demo: https://aungKphyo.github.io/Tip-Calculator/**
+
 A simple tip calculator built with HTML, CSS and JavaScript.
 
 Enter the bill amount and a tip percentage, press **CALCULATE**, and it shows the total to pay.
